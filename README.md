@@ -1,54 +1,71 @@
-# GoHighLevel Lead Flow Automation System
+<div align="center">
 
-## 📌 Overview
+<a href="https://guidexcrm.com"><img src="https://img.shields.io/badge/GuidexCRM-Solutions-0b1f3a?style=for-the-badge" alt="GuidexCRM Solutions"></a>
 
-System recovery and lead flow automation project for a business using GoHighLevel.
+# GoHighLevel System Recovery & Lead Flow Automation
 
----
+**A broken GHL account brought back to life, with every lead source in one place**
 
-## 🚧 Problem
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1E88E5?style=flat-square)
 
-- Broken system configurations
-- Login issues
-- Disconnected lead sources
-- Leads not centralized
+</div>
 
----
+| 📋 Project snapshot | |
+|---|---|
+| **Platform** | GoHighLevel |
+| **Scope** | System recovery, lead-source integration, pipeline structure |
+| **Headline result** | No more lead leakage across channels |
 
-## ⚙️ Solution
+## 🚧 The challenge
 
-### System Recovery
+- Broken configurations and login issues
+- Lead sources not connected
+- Leads scattered and not centralised
+
+## ⚙️ What we built
+
+**System recovery**
 - Fixed login and configuration issues
 - Restored platform stability
 
-### Lead Flow Integration
-- Connected website forms
-- Integrated landing pages
+**Lead flow integration**
+- Connected website forms and landing pages
 - Linked social media lead sources
 
-### CRM Structuring
-- Centralized lead database
-- Organized pipeline
+**CRM structure**
+- Centralised lead database
+- Organised pipeline with follow-up automation
+
+## 🔄 How it flows
+
+```mermaid
+flowchart LR
+A[Website]:::g --> D[GoHighLevel]:::g
+B[Landing pages]:::g --> D
+C[Social ads]:::g --> D
+D --> E[Pipeline]:::g --> F[SMS + email follow-up]:::g
+classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
+```
+
+## 🚀 Results
+
+- ✅ Centralised lead system
+- ✅ No lead loss between channels
+- ✅ Better tracking and visibility
+- ✅ Stable, smooth-running account
 
 ---
 
-## 🔄 System Flow
+<div align="center">
 
-Website / Landing Pages / Social → GHL → CRM → Follow-up
+### Need a system like this?
 
----
+We build, clean up and automate CRMs for teams in the US, UK, Australia, Europe and India.
 
-## 🧠 Tech Stack
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
 
-- GoHighLevel
-- Automation Workflows
-- Integrations
+<sub>Built by <a href="https://github.com/GuidexCRM25">GuidexCRM Solutions</a> · Client names are kept confidential</sub>
 
----
-
-## 🚀 Outcome
-
-- Centralized lead system
-- No lead loss
-- Improved tracking
-- Smooth system performance
+</div>
